@@ -4,6 +4,7 @@ import LaravelIcon from "./IconFrameworks/LaravelIcon.astro";
 import JavaIcon from "./IconLenguages/JavaIcon.astro";
 import PhpIcon from "./IconLenguages/PhpIcon.astro";
 import KotlinIcon from "./IconLenguages/KotlinIcon.astro";
+import JavaScriptIcon from "./IconLenguages/JavaScriptIcon.astro";
 ---
 
 <section id="projects-section">
@@ -16,6 +17,7 @@ import KotlinIcon from "./IconLenguages/KotlinIcon.astro";
     <button type="button" data-filter="php">PHP</button>
     <button type="button" data-filter="laravel">Laravel</button>
     <button type="button" data-filter="kotlin">Kotlin</button>
+    <button type="button" data-filter="javascript">JavaScript</button>
   </div>
 
   <!-- Contenido -->
@@ -62,6 +64,21 @@ import KotlinIcon from "./IconLenguages/KotlinIcon.astro";
         href="https://github.com/aleixSS-lab/LladosFitnessBMICalculator"
       />
       <KotlinIcon />
+    </div>
+
+    <div class="project" data-langs="javascript">
+      <h3>Pasa la bomba</h3>
+      <p>
+        A hyper-casual multiplayer web game made for DevChallenge3. From 2 to 8
+        players, each one in their own browser, share a randomly generated 2D
+        map. Someone carries a bomb that is about to explode and has to pass it
+        to another player by touching them before it goes off. The last player
+        standing wins. It also has a Hot Bomb mode, a Coin Rush mode, gadgets
+        spread around the map and bots. It was built with Node.js, Express,
+        Socket.IO and Canvas, developed in pair and with the help of AI agents.
+      </p>
+      <ButtonGitHub href="https://github.com/aleixSS-lab/Pasa-la-bomba" />
+      <JavaScriptIcon />
     </div>
   </div>
 </section>
