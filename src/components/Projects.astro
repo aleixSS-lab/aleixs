@@ -106,7 +106,8 @@ import JavaScriptIcon from "./IconLenguages/JavaScriptIcon.astro";
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: 98%;
+    box-sizing: border-box;
+    width: 100%;
     height: 97%;
     padding: 20px;
     background-color: var(--about-section-background);
@@ -122,7 +123,8 @@ import JavaScriptIcon from "./IconLenguages/JavaScriptIcon.astro";
     margin-bottom: 40px;
   }
   #projects-content {
-    width: 100%;
+    width: auto;
+    align-self: stretch;
     height: 98%;
   }
   .project {
@@ -176,5 +178,12 @@ import JavaScriptIcon from "./IconLenguages/JavaScriptIcon.astro";
     opacity: 1;
     background: var(--about-background);
     border-color: currentColor;
+  }
+
+  @media (max-width: 900px) {
+    .project {
+      width: 100%;
+      margin: 20px 0;
+    }
   }
 </style>
